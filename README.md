@@ -30,7 +30,10 @@
       <b>Apache Kafka</b>, and developed <b>PySpark</b> machine learning models for customer segmentation and recommendations.
       Added RAG over customer reviews with <b>Hugging Face embeddings and LangChain</b>, and used the <b>Claude API</b>
       to summarize recurring complaints into actionable themes.<br/><br/>
-      ⚡ <b>−40%</b> processing time &nbsp;·&nbsp; 🚀 <b>+30%</b> query execution &nbsp;·&nbsp; 🎯 <b>+25%</b> targeting accuracy &nbsp;·&nbsp; 🐞 <b>−20%</b> production bugs
+      <img src="assets/metrics/capitalone-processing.svg" alt="−40% processing time" height="26"/>
+      <img src="assets/metrics/capitalone-query.svg" alt="+30% query execution" height="26"/>
+      <img src="assets/metrics/capitalone-targeting.svg" alt="+25% targeting accuracy" height="26"/>
+      <img src="assets/metrics/capitalone-bugs.svg" alt="−20% production bugs" height="26"/>
     </td>
   </tr>
   <tr>
@@ -41,7 +44,9 @@
       <b>Google Cloud Run</b> loading <b>432K records</b> from 50+ procurement sources, a <b>Gemini</b> classification
       pipeline that screened <b>68K RFPs</b>, and <b>four production AI agents</b> built with <b>LangGraph</b> and RAG
       over <b>Pinecone</b>, backed by <b>FastAPI</b> REST APIs with JWT role-based access control.<br/><br/>
-      📥 <b>432K</b> records loaded &nbsp;·&nbsp; 📄 <b>68K</b> RFPs screened &nbsp;·&nbsp; 🤖 <b>4</b> production AI agents
+      <img src="assets/metrics/leadingcities-records.svg" alt="432K records loaded" height="26"/>
+      <img src="assets/metrics/leadingcities-rfps.svg" alt="68K RFPs screened" height="26"/>
+      <img src="assets/metrics/leadingcities-agents.svg" alt="4 production AI agents" height="26"/>
     </td>
   </tr>
   <tr>
@@ -52,7 +57,7 @@
       responsive interfaces with <b>Angular and TypeScript</b>. Designed a normalized <b>PostgreSQL</b> schema, added
       <b>Spring Data JPA</b> pagination and <b>Redis/HTTP</b> caching, secured services with <b>OAuth 2.0 and JWT</b>,
       and containerized components with <b>Docker</b>, with <b>JUnit and Mockito</b> tests in CI.<br/><br/>
-      ⚡ <b>−30%</b> page load time
+      <img src="assets/metrics/persistent-pageload.svg" alt="−30% page load time" height="26"/>
     </td>
   </tr>
 </table>
