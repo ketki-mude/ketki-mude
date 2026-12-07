@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="163" height="26" viewBox="0 0 163 26" role="img" aria-label="432K records loaded">
+  <clipPath id="r"><rect width="163" height="26" rx="6"/></clipPath>
+  <g clip-path="url(#r)">
+    <rect width="54" height="26" fill="#1F9E8F"/>
+    <rect x="54" width="109" height="26" fill="#1F9E8F" fill-opacity="0.14"/>
+  </g>
+  <rect x="0.5" y="0.5" width="162" height="25" rx="5.5" fill="none" stroke="#1F9E8F" stroke-opacity="0.55"/>
+  <g font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="12" dominant-baseline="central">
+    <text x="27.2" y="13.5" fill="#FFFFFF" font-weight="700" text-anchor="middle">432K</text>
+    <text x="108.9" y="13.5" fill="#1F9E8F" font-weight="600" text-anchor="middle">records loaded</text>
+  </g>
+</svg>

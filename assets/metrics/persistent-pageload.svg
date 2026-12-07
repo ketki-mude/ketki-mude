@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="169" height="26" viewBox="0 0 169 26" role="img" aria-label="−30% page load time">
+  <clipPath id="r"><rect width="169" height="26" rx="6"/></clipPath>
+  <g clip-path="url(#r)">
+    <rect width="59" height="26" fill="#1F9E8F"/>
+    <rect x="59" width="110" height="26" fill="#1F9E8F" fill-opacity="0.14"/>
+  </g>
+  <rect x="0.5" y="0.5" width="168" height="25" rx="5.5" fill="none" stroke="#1F9E8F" stroke-opacity="0.55"/>
+  <g font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="12" dominant-baseline="central">
+    <text x="29.4" y="13.5" fill="#FFFFFF" font-weight="700" text-anchor="middle">−30%</text>
+    <text x="114.0" y="13.5" fill="#1F9E8F" font-weight="600" text-anchor="middle">page load time</text>
+  </g>
+</svg>
