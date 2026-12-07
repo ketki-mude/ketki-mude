@@ -30,10 +30,7 @@
       <b>Apache Kafka</b>, and developed <b>PySpark</b> machine learning models for customer segmentation and recommendations.
       Added RAG over customer reviews with <b>Hugging Face embeddings and LangChain</b>, and used the <b>Claude API</b>
       to summarize recurring complaints into actionable themes.<br/><br/>
-      <img src="https://img.shields.io/badge/Processing_time-%E2%88%9240%25-1F9E8F?style=flat-square" alt="-40% processing time"/>
-      <img src="https://img.shields.io/badge/Query_execution-%2B30%25-2B5C8A?style=flat-square" alt="+30% query execution"/>
-      <img src="https://img.shields.io/badge/Targeting_accuracy-%2B25%25-3DA5D9?style=flat-square" alt="+25% targeting accuracy"/>
-      <img src="https://img.shields.io/badge/Production_bugs-%E2%88%9220%25-E0A526?style=flat-square" alt="-20% production bugs"/>
+      ⚡ <b>−40%</b> processing time &nbsp;·&nbsp; 🚀 <b>+30%</b> query execution &nbsp;·&nbsp; 🎯 <b>+25%</b> targeting accuracy &nbsp;·&nbsp; 🐞 <b>−20%</b> production bugs
     </td>
   </tr>
   <tr>
@@ -44,9 +41,7 @@
       <b>Google Cloud Run</b> loading <b>432K records</b> from 50+ procurement sources, a <b>Gemini</b> classification
       pipeline that screened <b>68K RFPs</b>, and <b>four production AI agents</b> built with <b>LangGraph</b> and RAG
       over <b>Pinecone</b>, backed by <b>FastAPI</b> REST APIs with JWT role-based access control.<br/><br/>
-      <img src="https://img.shields.io/badge/Records_loaded-432K-1F9E8F?style=flat-square" alt="432K records loaded"/>
-      <img src="https://img.shields.io/badge/RFPs_screened-68K-2B5C8A?style=flat-square" alt="68K RFPs screened"/>
-      <img src="https://img.shields.io/badge/Production_AI_agents-4-3DA5D9?style=flat-square" alt="4 production AI agents"/>
+      📥 <b>432K</b> records loaded &nbsp;·&nbsp; 📄 <b>68K</b> RFPs screened &nbsp;·&nbsp; 🤖 <b>4</b> production AI agents
     </td>
   </tr>
   <tr>
@@ -57,7 +52,7 @@
       responsive interfaces with <b>Angular and TypeScript</b>. Designed a normalized <b>PostgreSQL</b> schema, added
       <b>Spring Data JPA</b> pagination and <b>Redis/HTTP</b> caching, secured services with <b>OAuth 2.0 and JWT</b>,
       and containerized components with <b>Docker</b>, with <b>JUnit and Mockito</b> tests in CI.<br/><br/>
-      <img src="https://img.shields.io/badge/Page_load_time-%E2%88%9230%25-1F9E8F?style=flat-square" alt="-30% page load time"/>
+      ⚡ <b>−30%</b> page load time
     </td>
   </tr>
 </table>
