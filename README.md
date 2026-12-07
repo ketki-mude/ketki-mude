@@ -30,10 +30,10 @@
       <b>Apache Kafka</b>, and developed <b>PySpark</b> machine learning models for customer segmentation and recommendations.
       Added RAG over customer reviews with <b>Hugging Face embeddings and LangChain</b>, and used the <b>Claude API</b>
       to summarize recurring complaints into actionable themes.<br/><br/>
-      <img src="https://img.shields.io/badge/Processing_time-−40%25-1F9E8F?style=flat-square" alt="-40% processing time"/>
-      <img src="https://img.shields.io/badge/Query_execution-+30%25-2B5C8A?style=flat-square" alt="+30% query execution"/>
-      <img src="https://img.shields.io/badge/Targeting_accuracy-+25%25-3DA5D9?style=flat-square" alt="+25% targeting accuracy"/>
-      <img src="https://img.shields.io/badge/Production_bugs-−20%25-E0A526?style=flat-square" alt="-20% production bugs"/>
+      <img src="https://img.shields.io/badge/Processing_time-%E2%88%9240%25-1F9E8F?style=flat-square" alt="-40% processing time"/>
+      <img src="https://img.shields.io/badge/Query_execution-%2B30%25-2B5C8A?style=flat-square" alt="+30% query execution"/>
+      <img src="https://img.shields.io/badge/Targeting_accuracy-%2B25%25-3DA5D9?style=flat-square" alt="+25% targeting accuracy"/>
+      <img src="https://img.shields.io/badge/Production_bugs-%E2%88%9220%25-E0A526?style=flat-square" alt="-20% production bugs"/>
     </td>
   </tr>
   <tr>
@@ -57,7 +57,7 @@
       responsive interfaces with <b>Angular and TypeScript</b>. Designed a normalized <b>PostgreSQL</b> schema, added
       <b>Spring Data JPA</b> pagination and <b>Redis/HTTP</b> caching, secured services with <b>OAuth 2.0 and JWT</b>,
       and containerized components with <b>Docker</b>, with <b>JUnit and Mockito</b> tests in CI.<br/><br/>
-      <img src="https://img.shields.io/badge/Page_load_time-−30%25-1F9E8F?style=flat-square" alt="-30% page load time"/>
+      <img src="https://img.shields.io/badge/Page_load_time-%E2%88%9230%25-1F9E8F?style=flat-square" alt="-30% page load time"/>
     </td>
   </tr>
 </table>
