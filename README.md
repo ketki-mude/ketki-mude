@@ -25,11 +25,13 @@
     <td width="150" valign="top"><b>Jan 2025 – Present</b></td>
     <td>
       <b>Software Engineer</b> · <i>Capital One</i><br/>
-      Built an AI-powered Customer Analytics Platform with <b>Python, Django, Flask, React, and REST APIs</b>.
-      Real-time ingestion with <b>AWS Lambda, Apache Kafka, and PySpark</b>, plus RAG with
-      <b>LangChain, Hugging Face embeddings, and the Claude API</b> over unstructured customer feedback.<br/><br/>
+      Built a Customer Analytics Platform with <b>Python, Django, Flask, and React</b>, backed by a <b>MySQL and MongoDB</b>
+      data layer. Built real-time ingestion pipelines with <b>AWS Lambda</b>, connected microservices through
+      <b>Apache Kafka</b>, and developed <b>PySpark</b> machine learning models for customer segmentation and recommendations.
+      Added RAG over customer reviews with <b>Hugging Face embeddings and LangChain</b>, and used the <b>Claude API</b>
+      to summarize recurring complaints into actionable themes.<br/><br/>
       <img src="https://img.shields.io/badge/Processing_time-−40%25-1F9E8F?style=flat-square" alt="-40% processing time"/>
-      <img src="https://img.shields.io/badge/Query_performance-+30%25-2B5C8A?style=flat-square" alt="+30% query performance"/>
+      <img src="https://img.shields.io/badge/Query_execution-+30%25-2B5C8A?style=flat-square" alt="+30% query execution"/>
       <img src="https://img.shields.io/badge/Targeting_accuracy-+25%25-3DA5D9?style=flat-square" alt="+25% targeting accuracy"/>
       <img src="https://img.shields.io/badge/Production_bugs-−20%25-E0A526?style=flat-square" alt="-20% production bugs"/>
     </td>
@@ -38,34 +40,24 @@
     <td valign="top"><b>Apr 2026 – Present</b></td>
     <td>
       <b>Full-Stack Developer, Applied AI</b> · <i>Leading Cities</i> (Intern Apr–Aug 2026; Volunteer since Aug 2026)<br/>
-      Platform matching startups with government contracts. Python ETL on Google Cloud Run loading
-      <b>432K records</b> from 50+ sources, a Gemini classification pipeline that screened <b>68K RFPs</b>,
-      and <b>four production AI agents</b> built with LangGraph and RAG over Pinecone.
+      Platform matching startups with government contracts and investors. Built a Python ETL pipeline on
+      <b>Google Cloud Run</b> loading <b>432K records</b> from 50+ procurement sources, a <b>Gemini</b> classification
+      pipeline that screened <b>68K RFPs</b>, and <b>four production AI agents</b> built with <b>LangGraph</b> and RAG
+      over <b>Pinecone</b>, backed by <b>FastAPI</b> REST APIs with JWT role-based access control.<br/><br/>
+      <img src="https://img.shields.io/badge/Records_loaded-432K-1F9E8F?style=flat-square" alt="432K records loaded"/>
+      <img src="https://img.shields.io/badge/RFPs_screened-68K-2B5C8A?style=flat-square" alt="68K RFPs screened"/>
+      <img src="https://img.shields.io/badge/Production_AI_agents-4-3DA5D9?style=flat-square" alt="4 production AI agents"/>
     </td>
   </tr>
   <tr>
-    <td valign="top"><b>2026 – Present</b></td>
+    <td valign="top"><b>Jul 2021 – Dec 2023</b></td>
     <td>
-      <b>Research Assistant</b> · <i>Northeastern University / PNNL</i><br/>
-      ML pipeline on Databricks processing 20+ GB of proteomic data. PySpark and XGBoost on
-      350K+ samples across 50+ bacterial species. Mentoring incoming researchers on ML workflows.
-    </td>
-  </tr>
-  <tr>
-    <td valign="top"><b>2023</b></td>
-    <td>
-      <b>Senior Software Engineer</b> · <i>Persistent Systems (Client: HDFC Bank)</i><br/>
-      Led a Snowflake migration with dbt (<b>40% faster queries, 30% cost savings</b>).
-      Built real-time Kafka streaming for fraud detection. Automated ETL orchestration with Airflow,
-      Slack alerting, and monitoring.
-    </td>
-  </tr>
-  <tr>
-    <td valign="top"><b>2021 – 2023</b></td>
-    <td>
-      <b>Software Engineer</b> · <i>Persistent Systems (Client: HDFC Bank)</i><br/>
-      Optimized SQL across 10M+ row datasets (<b>25% faster processing</b>). Built Power BI dashboards
-      for 200+ stakeholders. Set up CI/CD with GitHub Actions and Docker on AWS (<b>20% faster deployments</b>).
+      <b>Senior Software Engineer</b> · <i>Persistent Systems</i><br/>
+      Architected a scalable, cloud-based CRM platform with <b>Java, Spring Boot, and microservices</b>, and built
+      responsive interfaces with <b>Angular and TypeScript</b>. Designed a normalized <b>PostgreSQL</b> schema, added
+      <b>Spring Data JPA</b> pagination and <b>Redis/HTTP</b> caching, secured services with <b>OAuth 2.0 and JWT</b>,
+      and containerized components with <b>Docker</b>, with <b>JUnit and Mockito</b> tests in CI.<br/><br/>
+      <img src="https://img.shields.io/badge/Page_load_time-−30%25-1F9E8F?style=flat-square" alt="-30% page load time"/>
     </td>
   </tr>
 </table>
